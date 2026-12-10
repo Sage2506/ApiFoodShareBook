@@ -2,7 +2,7 @@
 
 module Api
   module V1
-    class UserLikesDishes < ApplicationController
+    class UserLikesDishesController < ApplicationController
       def create
         user_likes_dish = UserLikesDish.new(user_likes_dish_params)
         if user_likes_dish.save
