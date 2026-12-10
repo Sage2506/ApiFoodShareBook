@@ -102,9 +102,10 @@ The API is then available at `http://localhost:5000/api/v1`. Keep the database
 and secret environment variables set in the terminal session running Rails.
 When opening a new terminal, export them again.
 
-> **Seed data:** `db/seeds.rb` currently references measure ID 9, but creates
-> only eight measures. On a fresh database, `bin/rails db:seed` can therefore
-> fail with a foreign-key error. The API can be started without seed data.
+> **Seed data:** `db/seeds.rb` includes sample ingredients and dishes along
+> with the initial roles, users, and measures. Run `bin/rails db:seed` once on a
+> fresh database; the script creates records directly and is not designed to be
+> rerun against an already seeded database.
 
 ## API overview
 
